@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自动跳转到 Bilibili 直播</title>
+
+  <!-- Open Graph 标签（适用于大部分社交平台，包括微信） -->
+  <meta property="og:title" content="Bilibili 直播间" />
+  <meta property="og:description" content="欢迎观看 Bilibili 直播！点击进入直播间，畅享精彩内容。" />
+  <meta property="og:image" content="https://www.example.com/path-to-your-image.jpg" /> <!-- 替换为你想要显示的封面图 -->
+  <meta property="og:url" content="https://live.bilibili.com/1708054332" /> <!-- 直播间 URL -->
+
+  <!-- 微信分享的标签 -->
+  <meta name="wx:app-id" content="你的微信小程序或公众号ID" /> <!-- 可选，适用于小程序 -->
+  <meta name="wx:page" content="你的页面信息" /> <!-- 可选，适用于小程序 -->
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>点击下方链接进入 Bilibili 直播间</h1>
+
+  <!-- 直接跳转链接 -->
+  <a href="https://live.bilibili.com/1708054332" target="_blank">点击进入直播间</a>
+
+  <script>
+    // 页面加载后立即跳转到直播间
+    window.location.href = "https://live.bilibili.com/1708054332"; // 自动跳转到直播间
+  </script>
+</body>
+</html>
